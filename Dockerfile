@@ -3,7 +3,7 @@ FROM ubuntu:26.04@sha256:d66b366dac61b575bee2aef07e9c26e8070096fbe84a3d4d3eb0da0
 # renovate: datasource=github-releases depName=stablyai/orca
 ARG ORCA_VERSION=1.4.274
 # renovate: datasource=github-releases depName=cli/cli
-ARG GH_VERSION=2.105.0
+ARG GH_VERSION=2.106.0
 ARG TARGETARCH
 
 ENV DEBIAN_FRONTEND=noninteractive
