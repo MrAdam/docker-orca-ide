@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.1.8](https://github.com/MrAdam/docker-orca-ide/compare/v1.1.7...v1.1.8) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency stablyai/orca to v1.4.315 ([#103](https://github.com/MrAdam/docker-orca-ide/issues/103)) ([4ac5677](https://github.com/MrAdam/docker-orca-ide/commit/4ac567763bc314e10baab006d095365943a7b008))
+* **deps:** update dependency stablyai/orca to v1.4.316 ([#105](https://github.com/MrAdam/docker-orca-ide/issues/105)) ([77ffaa6](https://github.com/MrAdam/docker-orca-ide/commit/77ffaa604af00d0fc1e4c519add3a67326a9cd97))
+* **deps:** update dependency stablyai/orca to v1.4.317 ([#106](https://github.com/MrAdam/docker-orca-ide/issues/106)) ([24633a9](https://github.com/MrAdam/docker-orca-ide/commit/24633a961259a3b51b88bf68e669c44d9f6f6bfe))
+* **deps:** update dependency stablyai/orca to v1.4.318 ([#107](https://github.com/MrAdam/docker-orca-ide/issues/107)) ([9203756](https://github.com/MrAdam/docker-orca-ide/commit/92037563111eee602d49d2f555d54ac8617123f4))
+* **deps:** update dependency stablyai/orca to v1.4.319 ([#108](https://github.com/MrAdam/docker-orca-ide/issues/108)) ([74878e5](https://github.com/MrAdam/docker-orca-ide/commit/74878e5231c9b462f0e65c055ad03cc77ead37bf))
+* **deps:** update dependency stablyai/orca to v1.4.320 ([#109](https://github.com/MrAdam/docker-orca-ide/issues/109)) ([98fdce1](https://github.com/MrAdam/docker-orca-ide/commit/98fdce17497a500965ea62679038b13e14233ceb))
+* **deps:** update dependency stablyai/orca to v1.4.321 ([#110](https://github.com/MrAdam/docker-orca-ide/issues/110)) ([1834810](https://github.com/MrAdam/docker-orca-ide/commit/18348100332ab471caeb2bcddbb88379e7ed868a))
+* **deps:** update dependency stablyai/orca to v1.4.322 ([#111](https://github.com/MrAdam/docker-orca-ide/issues/111)) ([91c18c5](https://github.com/MrAdam/docker-orca-ide/commit/91c18c5e38e66554e6298da905304ce93aae6698))
+* **deps:** update dependency stablyai/orca to v1.4.326 ([#112](https://github.com/MrAdam/docker-orca-ide/issues/112)) ([a88274b](https://github.com/MrAdam/docker-orca-ide/commit/a88274b0ec5ca38ba4c73aea03b6634c29144efe))
+* **deps:** update dependency stablyai/orca to v1.4.327 ([#113](https://github.com/MrAdam/docker-orca-ide/issues/113)) ([0687322](https://github.com/MrAdam/docker-orca-ide/commit/0687322597190fa329e3963e4d8eab276bb36087))
+
 ## [1.1.7](https://github.com/MrAdam/docker-orca-ide/compare/v1.1.6...v1.1.7) (2026-12-21)
 
 
